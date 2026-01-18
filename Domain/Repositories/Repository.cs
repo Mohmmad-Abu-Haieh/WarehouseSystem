@@ -43,7 +43,6 @@ namespace Entity.Repositories
         {
             _dbSet.Update(entity);
             await _context.SaveChangesAsync();
-
         }
 
         public async Task DeleteAsync(Guid id)
