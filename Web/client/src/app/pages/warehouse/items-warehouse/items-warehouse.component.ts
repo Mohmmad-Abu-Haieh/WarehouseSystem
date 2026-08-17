@@ -18,7 +18,7 @@ dataOfTable = {
     DataCount: 0
   };
   pagesArray: number[] = [];
-  warehouseId =null;
+  warehouseId = null;
   constructor(
     public warehouseService: WarehouseService,
     private route: ActivatedRoute,
@@ -33,7 +33,7 @@ dataOfTable = {
   this.dataOfTable.PageIndex = 0;
   this.loadWarehouseItems();
 }
-loadWarehouseItems() {
+ loadWarehouseItems() {
 const filter = {
       keyword: this.dataOfTable.keyword,
       pageIndex: this.dataOfTable.PageIndex,
@@ -49,12 +49,12 @@ const filter = {
     console.error('Error:', error);
   });
 }
-changePage(newPageIndex: number) {
+  changePage(newPageIndex: number) {
     if (newPageIndex < 0 || newPageIndex >= this.pagesArray.length) return;
     this.dataOfTable.PageIndex = newPageIndex;
     this.loadWarehouseItems();
   }
-ngOnDestroy(): void {
+  ngOnDestroy(): void {
   }
 }
 

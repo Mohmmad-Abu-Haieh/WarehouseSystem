@@ -6,7 +6,6 @@ using Entity.Context;
 using Entity.WorkContext;
 using Microsoft.EntityFrameworkCore;
 using SharedKernel;
-
 namespace Domain.Service;
 
 public class UserService : IUserService
@@ -121,10 +120,8 @@ public class UserService : IUserService
                                        item.FullName.Contains(param.Keyword)
                                     || item.Email.Contains(param.Keyword)
                                     || item.Mobile.Contains(param.Keyword)
-                                : true)
-                                )
+                                : true))
                               .OrderByDescending(item => item.CreatedOn);
-
         int count = await query.CountAsync();
         var data = await query
                         .Skip(param.PageIndex * param.PageSize)

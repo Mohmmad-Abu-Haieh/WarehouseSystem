@@ -1,4 +1,4 @@
 export const environment = {
   production: false,
-     BOLink: 'http://localhost:5017'
+     BOLink: 'http://warehouseApp.us-east-2.elasticbeanstalk.com'
 };
